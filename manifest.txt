@@ -1,4 +1,4 @@
-1.11
-1301808
-3dc00e79044d4b54f45f6c328c9ff9c69edefc9f9b6c1652289efc344229b73a
-https://raw.githubusercontent.com/avtoelectrik05-creator/PumpController-Updates/main/firmware/PumpController_v1.11.ino.bin
+1.12
+1305776
+e6efdbea9a1fc5d9020550bbf9cc8392a8cfb1cd9e1f697532ea369a14b4b01e
+https://raw.githubusercontent.com/avtoelectrik05-creator/PumpController-Updates/main/firmware/PumpController_v1.12.ino.bin
