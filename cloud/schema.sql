@@ -1,0 +1,6 @@
+CREATE TABLE IF NOT EXISTS pump (
+ id INTEGER PRIMARY KEY CHECK(id=1), snapshot TEXT NOT NULL DEFAULT '{}',
+ seen INTEGER NOT NULL DEFAULT 0, mode INTEGER NOT NULL DEFAULT 0,
+ command_id TEXT, command_boot TEXT, command_type TEXT, command_state TEXT, expires INTEGER NOT NULL DEFAULT 0
+);
+INSERT OR IGNORE INTO pump(id) VALUES(1);
