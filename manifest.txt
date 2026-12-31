@@ -1,0 +1,4 @@
+1.8
+1296288
+b567af04335a3e3c5d3af2105fc787644cc7850a669100e28c4a50079a02bb30
+https://raw.githubusercontent.com/avtoelectrik05-creator/PumpController-Updates/main/firmware/PumpController_v1.8.ino.bin
