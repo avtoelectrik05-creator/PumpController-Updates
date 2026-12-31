@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: pumpcontroller
+    runtime: node
+    plan: free
+    buildCommand: npm ci
+    startCommand: npm start
+    healthCheckPath: /healthz
+    envVars:
+      - key: OWNER_KEY
+        sync: false
+      - key: DEVICE_KEY
+        sync: false

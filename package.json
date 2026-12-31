@@ -1,0 +1,1 @@
+{"name":"pumpcontroller-render","version":"1.13.0","private":true,"type":"module","engines":{"node":">=22.13.0 <25"},"scripts":{"start":"node cloud/render.mjs"}}
